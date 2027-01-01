@@ -40,11 +40,11 @@
       "name": "Tenders (5 stuks)",
       "price": "€6,5",
       "active": true,
-      "image": "/images/golden-crispy-chicken-tenders-–-5-stuks.png"
+      "image": "/images/crispy-chicken-tenders-with-red-label.png"
     },
     {
       "name": "Schnitzel (3 stuks)",
-      "image": "/images/schnitzel-3-stuks.png",
+      "image": "/images/golden-crispy-schnitzels-–-3-stuks.png",
       "price": "€6",
       "active": true
     },
