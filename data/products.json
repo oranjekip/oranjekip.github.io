@@ -31,19 +31,19 @@
       "active": true
     },
     {
-      "name": "Crispy Hotwings (5 stuks)",
+      "name": "Crispy Hotwings",
       "image": "/images/crispy-golden-chicken-wings-with-“5-stuks”-badge.png",
       "price": "€7",
       "active": true
     },
     {
-      "name": "Tenders (5 stuks)",
+      "name": "Tenders",
       "price": "€6,5",
       "active": true,
       "image": "/images/crispy-chicken-tenders-with-red-label.png"
     },
     {
-      "name": "Schnitzel (3 stuks)",
+      "name": "Schnitzel",
       "image": "/images/golden-crispy-schnitzels-–-3-stuks.png",
       "price": "€6",
       "active": true
